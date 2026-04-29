@@ -1,15 +1,26 @@
-# OS / editor
+# =========================
+# OS / Editor
+# =========================
 .DS_Store
 Thumbs.db
+desktop.ini
 *.tmp
+*.temp
 *.log
+*.swp
+*.swo
+*~
 
-# Keil uVision user files
+# =========================
+# Keil uVision
+# =========================
 *.uvopt
+*.uvoptx
 *.uvgui.*
 *.bak
+*.pdsc
 
-# Build outputs
+# Keil build outputs
 *.o
 *.d
 *.crf
@@ -18,9 +29,50 @@ Thumbs.db
 *.map
 *.axf
 *.hex
+*.bin
+*.elf
 *.htm
 *.lnp
 *.sct
+*.uvguix.*
 
 # Keil output directories
 Project/MDK-ARM/obj/
+Project/MDK-ARM/Objects/
+Project/MDK-ARM/List/
+Project/MDK-ARM/RTE/
+
+# =========================
+# STM32CubeIDE / Eclipse
+# =========================
+.settings/
+.metadata/
+Debug/
+Release/
+
+# =========================
+# IAR Embedded Workbench
+# =========================
+*.ewd
+*.eww
+*.ewp
+*.ewt
+*.dep
+*.pbd
+*.browse
+*.dnx
+*.map
+*.out
+settings/
+
+# =========================
+# VSCode / JetBrains
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Optional: docs/build cache
+# =========================
+*.pyc
+__pycache__/
