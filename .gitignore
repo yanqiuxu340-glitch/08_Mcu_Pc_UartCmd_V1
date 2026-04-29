@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Keil uVision user files
+*.uvopt
+*.uvgui.*
+*.bak
+
+# Build outputs
+*.o
+*.d
+*.crf
+*.dep
+*.lst
+*.map
+*.axf
+*.hex
+*.htm
+*.lnp
+*.sct
+
+# Keil output directories
+Project/MDK-ARM/obj/
